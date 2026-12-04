@@ -59,7 +59,7 @@ jobs:
     if: ${{ vars.FLAKE_LOCK_FRESH == 'true' }}
     permissions:
       contents: read
-    uses: JacobPEvans/.github/.github/workflows/_flake-lock-fresh.yml@2250f81d3f94cc1d2906f06dc1ab9d0c2cdfacbd # v1.73.1
+    uses: JacobPEvans/.github/.github/workflows/_flake-lock-fresh.yml@809f820511bd1e69f9a6829f3a9805bbaeb0fdd8 # v1.73.2
     with:
       max_age_days: 30
 
