@@ -156,16 +156,16 @@
     "tofu-github": {
       "flake": false,
       "locked": {
-        "lastModified": 1791741311,
-        "narHash": "sha256-peh/LR48a0GHATpwl/Ly2WPO8XXiMEx+M8UiVaM+P78=",
-        "owner": "dryvist",
+        "lastModified": 1796392301,
+        "narHash": "sha256-9LivYEW7wibcZVtEjSRX34vxgNfcrVg9peMyJKTv1Yw=",
+        "owner": "JacobPEvans",
         "repo": "tofu-github",
-        "rev": "8ab8f6912d2e2f7bf24a95856934c7a32698a021",
+        "rev": "f019618a6489943eda1f6f42695e119d73627747",
         "type": "github"
       },
       "original": {
-        "owner": "dryvist",
-        "ref": "v1.29.0",
+        "owner": "JacobPEvans",
+        "ref": "v1",
         "repo": "tofu-github",
         "type": "github"
       }
