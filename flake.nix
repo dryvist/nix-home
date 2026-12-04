@@ -52,7 +52,7 @@
     # subject regex the org rulesets enforce, so the local commit-msg hook
     # and the server check read the same copy.
     tofu-github = {
-      url = "github:dryvist/tofu-github?ref=v1.29.0";
+      url = "github:JacobPEvans/tofu-github?ref=v1";
       flake = false;
     };
   };
