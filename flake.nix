@@ -29,12 +29,9 @@
       flake = false;
     };
 
-    # flow-lock / deployment-json: single-writer lease + gated credential
-    # injection for shared desired-state objects. Guests receive these vendored
-    # inside the inventory_resolve Ansible role; a workstation has no such path,
-    # so without this they are absent from PATH.
+    # Adds the flow-lock and deployment-json command line tools.
     homelab-contracts = {
-      url = "github:jpe-ansible/homelab-contracts?ref=v5";
+      url = "github:jpe-ansible/homelab-contracts";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

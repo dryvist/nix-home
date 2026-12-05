@@ -47,16 +47,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1795212329,
-        "narHash": "sha256-iaG65Qg7kNFWGgJD+T1CWOFRiXI4p4AQXYh43Ia9MFs=",
+        "lastModified": 1796427573,
+        "narHash": "sha256-i8pqPFirT0iEH7B67Mo369xl5Fh/Z4ZG4zp0dH0RnuE=",
         "owner": "jpe-ansible",
         "repo": "homelab-contracts",
-        "rev": "4d6d10124ae4abb2ca1dc65196def4d3ad2c753d",
+        "rev": "f6e4ebba06d57708a8ca05b9424b5e7ba1f7be45",
         "type": "github"
       },
       "original": {
         "owner": "jpe-ansible",
-        "ref": "v5",
         "repo": "homelab-contracts",
         "type": "github"
       }
