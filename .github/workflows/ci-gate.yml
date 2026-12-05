@@ -3,8 +3,7 @@
 # Change detection, the standard checks (Nix Validate, Markdown Lint, File
 # Size), the lock freshness check, the queue watchdog, and result aggregation
 # are delegated to JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1 and
-# reported as `gate / Merge Gate`. The `merge-gate` job reports the same result
-# as `Merge Gate`.
+# reported as `gate / Merge Gate`.
 #
 # dependency_review is off in this repo.
 
@@ -53,15 +52,3 @@ jobs:
         markdown:
           - '**.md'
           - '.markdownlint*'
-
-  merge-gate:
-    name: Merge Gate
-    needs: [gate]
-    if: ${{ !cancelled() }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Aggregate results
-        uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # release/v1
-        with:
-          jobs: ${{ toJSON(needs) }}
