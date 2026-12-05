@@ -25,7 +25,7 @@
     # locally with `--override-input orbstack-kubernetes path:<checkout>` for
     # development.
     orbstack-kubernetes = {
-      url = "github:dryvist/orbstack-kubernetes";
+      url = "github:dryvist/orbstack-kubernetes?ref=v2";
       flake = false;
     };
 
@@ -34,7 +34,7 @@
     # inside the inventory_resolve Ansible role; a workstation has no such path,
     # so without this they are absent from PATH.
     homelab-contracts = {
-      url = "github:jpe-ansible/homelab-contracts";
+      url = "github:jpe-ansible/homelab-contracts?ref=v5";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -44,7 +44,7 @@
     # locking nix-ai's own transitive inputs (nix-claude-code, nix-codex,
     # nix-agy, ...) into this repo's flake.lock.
     nix-ai = {
-      url = "github:dryvist/nix-ai";
+      url = "github:dryvist/nix-ai?ref=v8";
       flake = false;
     };
 
@@ -52,7 +52,7 @@
     # subject regex the org rulesets enforce, so the local commit-msg hook
     # and the server check read the same copy.
     tofu-github = {
-      url = "github:JacobPEvans/tofu-github";
+      url = "github:JacobPEvans/tofu-github?ref=v1";
       flake = false;
     };
   };
