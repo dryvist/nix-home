@@ -25,16 +25,13 @@
     # locally with `--override-input orbstack-kubernetes path:<checkout>` for
     # development.
     orbstack-kubernetes = {
-      url = "github:dryvist/orbstack-kubernetes?ref=v2";
+      url = "github:dryvist/orbstack-kubernetes?ref=v2.0.6";
       flake = false;
     };
 
-    # flow-lock / deployment-json: single-writer lease + gated credential
-    # injection for shared desired-state objects. Guests receive these vendored
-    # inside the inventory_resolve Ansible role; a workstation has no such path,
-    # so without this they are absent from PATH.
+    # Adds the flow-lock and deployment-json command line tools.
     homelab-contracts = {
-      url = "github:jpe-ansible/homelab-contracts?ref=v5";
+      url = "github:jpe-ansible/homelab-contracts";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -44,7 +41,7 @@
     # locking nix-ai's own transitive inputs (nix-claude-code, nix-codex,
     # nix-agy, ...) into this repo's flake.lock.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v8";
+      url = "github:dryvist/nix-ai?ref=v7";
       flake = false;
     };
 
