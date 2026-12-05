@@ -47,16 +47,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1795212329,
-        "narHash": "sha256-iaG65Qg7kNFWGgJD+T1CWOFRiXI4p4AQXYh43Ia9MFs=",
+        "lastModified": 1796427573,
+        "narHash": "sha256-i8pqPFirT0iEH7B67Mo369xl5Fh/Z4ZG4zp0dH0RnuE=",
         "owner": "jpe-ansible",
         "repo": "homelab-contracts",
-        "rev": "4d6d10124ae4abb2ca1dc65196def4d3ad2c753d",
+        "rev": "f6e4ebba06d57708a8ca05b9424b5e7ba1f7be45",
         "type": "github"
       },
       "original": {
         "owner": "jpe-ansible",
-        "ref": "v5",
         "repo": "homelab-contracts",
         "type": "github"
       }
@@ -64,16 +63,15 @@
     "nix-ai": {
       "flake": false,
       "locked": {
-        "lastModified": 1792354275,
-        "narHash": "sha256-gK8qD2b9eyGbI9ib9Zplf5XF+7J3aF/CG9o8iF/qsEU=",
+        "lastModified": 1796437925,
+        "narHash": "sha256-2kXsMIP75RXE8lgeaPFAfIGWfxg6grwnC10Ojb+uDhY=",
         "owner": "dryvist",
         "repo": "nix-ai",
-        "rev": "026d96e7d198717800cb17eb77c707f4f16ec87f",
+        "rev": "4c42c85425d181bcf8775e4caf7f037acb0d81af",
         "type": "github"
       },
       "original": {
         "owner": "dryvist",
-        "ref": "v7",
         "repo": "nix-ai",
         "type": "github"
       }
@@ -113,16 +111,15 @@
     "orbstack-kubernetes": {
       "flake": false,
       "locked": {
-        "lastModified": 1782974643,
-        "narHash": "sha256-ge2/RtvN2ZCsO7oFgzzwtNwPC7xnAzPcImv8CLvk9pI=",
+        "lastModified": 1783538898,
+        "narHash": "sha256-nfzMube6gHuYX787wMB69Ehsnp6WXYFix+WGYxNQ39I=",
         "owner": "dryvist",
         "repo": "orbstack-kubernetes",
-        "rev": "1048f9a4fb9d3d2c8fb70d3e23bd50127d135c59",
+        "rev": "cf46b9fc78be97dca3a7f34c98a66f99939fb7cc",
         "type": "github"
       },
       "original": {
         "owner": "dryvist",
-        "ref": "v2.0.6",
         "repo": "orbstack-kubernetes",
         "type": "github"
       }
@@ -156,16 +153,15 @@
     "tofu-github": {
       "flake": false,
       "locked": {
-        "lastModified": 1796392301,
-        "narHash": "sha256-9LivYEW7wibcZVtEjSRX34vxgNfcrVg9peMyJKTv1Yw=",
+        "lastModified": 1796415602,
+        "narHash": "sha256-iYOdhLnVGu9aMCY0zbs3YKBx2qgRnSMGGbviF+/G0+0=",
         "owner": "JacobPEvans",
         "repo": "tofu-github",
-        "rev": "f019618a6489943eda1f6f42695e119d73627747",
+        "rev": "ed117071a75589b16e1744e2ec7e7c0435bc1c4e",
         "type": "github"
       },
       "original": {
         "owner": "JacobPEvans",
-        "ref": "v1",
         "repo": "tofu-github",
         "type": "github"
       }
