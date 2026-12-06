@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.64.5](https://github.com/dryvist/nix-home/compare/v1.64.4...v1.64.5) (2026-12-06)
+
+
+### Bug Fixes
+
+* **flake:** take homelab-contracts on its major tag ([#874](https://github.com/dryvist/nix-home/issues/874)) ([69cec9f](https://github.com/dryvist/nix-home/commit/69cec9f835991d4d83cd50e185566bed934be68c))
+
 ## [1.64.4](https://github.com/dryvist/nix-home/compare/v1.64.3...v1.64.4) (2026-11-25)
 
 

@@ -29,10 +29,7 @@
       flake = false;
     };
 
-    # flow-lock / deployment-json: single-writer lease + gated credential
-    # injection for shared desired-state objects. Guests receive these vendored
-    # inside the inventory_resolve Ansible role; a workstation has no such path,
-    # so without this they are absent from PATH.
+    # Adds the flow-lock and deployment-json command line tools.
     homelab-contracts = {
       url = "github:jpe-ansible/homelab-contracts?ref=v5";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -44,7 +41,7 @@
     # locking nix-ai's own transitive inputs (nix-claude-code, nix-codex,
     # nix-agy, ...) into this repo's flake.lock.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v7";
+      url = "github:dryvist/nix-ai?ref=v8";
       flake = false;
     };
 
@@ -52,7 +49,7 @@
     # subject regex the org rulesets enforce, so the local commit-msg hook
     # and the server check read the same copy.
     tofu-github = {
-      url = "github:dryvist/tofu-github?ref=v1.29.0";
+      url = "github:JacobPEvans/tofu-github?ref=v1";
       flake = false;
     };
   };

@@ -1,11 +1,9 @@
-# CI Gate — thin caller of the org reusable merge gate.
+# CI Gate: thin caller of the org reusable merge gate.
 #
 # Change detection, the standard checks (Nix Validate, Markdown Lint, File
-# Size), the queue watchdog, and result aggregation are delegated to
-# JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1 A repo-local "Merge Gate"
-# job re-aggregates the shared gate's single result so the required status
-# check context stays exactly "Merge Gate" (what branch protection requires) —
-# a called-workflow job would instead report as "<job-id> / Merge Gate".
+# Size), the lock freshness check, the queue watchdog, and result aggregation
+# are delegated to JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1 and
+# reported as `gate / Merge Gate`.
 #
 # dependency_review is off in this repo.
 
@@ -24,7 +22,7 @@ permissions:
   pull-requests: read
 
 jobs:
-  shared-gate:
+  gate:
     permissions:
       contents: read
       pull-requests: read
@@ -41,6 +39,8 @@ jobs:
       nix_build: true
       nix_build_command: nix build .#bws .#grip .#gh-stack --print-build-logs
       dependency_review: false
+      # Off unless the FLAKE_LOCK_FRESH repository variable is 'true'.
+      flake_lock_max_age_days: ${{ vars.FLAKE_LOCK_FRESH == 'true' && 30 || 0 }}
       filters: |
         nix:
           - '**.nix'
@@ -52,26 +52,3 @@ jobs:
         markdown:
           - '**.md'
           - '.markdownlint*'
-
-  flake-lock-fresh:
-    name: Flake Lock Fresh
-    # Off unless the FLAKE_LOCK_FRESH repository variable is 'true'.
-    if: ${{ vars.FLAKE_LOCK_FRESH == 'true' }}
-    permissions:
-      contents: read
-    uses: JacobPEvans/.github/.github/workflows/_flake-lock-fresh.yml@d56b3502218723ed027bdd19d163879542d6ef94 # v1.63.0
-    with:
-      max_age_days: 30
-
-  gate:
-    name: Merge Gate
-    needs: [shared-gate, flake-lock-fresh]
-    if: ${{ always() && !cancelled() }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Aggregate results
-        uses: re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35 # release/v1
-        with:
-          allowed-skips: flake-lock-fresh
-          jobs: ${{ toJSON(needs) }}
