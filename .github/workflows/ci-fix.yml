@@ -43,11 +43,3 @@ jobs:
       failure_head_repository: ${{ github.event_name == 'workflow_dispatch' && github.repository || '' }}
       failure_actor: ${{ github.event_name == 'workflow_dispatch' && github.actor || '' }}
     secrets: inherit
-
-  queue-watchdog:
-    permissions:
-      actions: write
-      contents: read
-    uses: JacobPEvans/.github/.github/workflows/_queue-watchdog.yml@v1
-    with:
-      queue_timeout_minutes: 10
