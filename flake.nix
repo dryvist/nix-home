@@ -31,7 +31,7 @@
 
     # Adds the flow-lock and deployment-json command line tools.
     homelab-contracts = {
-      url = "github:jpe-ansible/homelab-contracts";
+      url = "github:jpe-ansible/homelab-contracts?ref=v5";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

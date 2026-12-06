@@ -47,15 +47,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796427573,
-        "narHash": "sha256-i8pqPFirT0iEH7B67Mo369xl5Fh/Z4ZG4zp0dH0RnuE=",
+        "lastModified": 1796580624,
+        "narHash": "sha256-p3wXA9710nOtsP2PV7KQ7VTY6UAqCo/6hBPjDhVf9DY=",
         "owner": "jpe-ansible",
         "repo": "homelab-contracts",
-        "rev": "f6e4ebba06d57708a8ca05b9424b5e7ba1f7be45",
+        "rev": "fcc485a782b9402a63c912e957e80b3b04ecd6e6",
         "type": "github"
       },
       "original": {
         "owner": "jpe-ansible",
+        "ref": "v5",
         "repo": "homelab-contracts",
         "type": "github"
       }
@@ -63,16 +64,16 @@
     "nix-ai": {
       "flake": false,
       "locked": {
-        "lastModified": 1792354275,
-        "narHash": "sha256-gK8qD2b9eyGbI9ib9Zplf5XF+7J3aF/CG9o8iF/qsEU=",
+        "lastModified": 1796580975,
+        "narHash": "sha256-qY7BfgZQJTJK72O7agS1xKApRSx6GBEsdQwHx3CEK20=",
         "owner": "dryvist",
         "repo": "nix-ai",
-        "rev": "026d96e7d198717800cb17eb77c707f4f16ec87f",
+        "rev": "1ebab2a838c5cb8cd6e1477cedd1c49f56c6d88e",
         "type": "github"
       },
       "original": {
         "owner": "dryvist",
-        "ref": "v7",
+        "ref": "v8",
         "repo": "nix-ai",
         "type": "github"
       }
