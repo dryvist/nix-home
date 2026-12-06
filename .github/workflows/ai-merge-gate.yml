@@ -1,5 +1,7 @@
 name: AI Merge Gate
-on: pull_request
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
 concurrency:
   group: caller-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
