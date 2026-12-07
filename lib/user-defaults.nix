@@ -5,7 +5,7 @@
 # consumed WITHOUT one — standalone evaluation and the module-eval check.
 #
 # `homeManagerStateVersion` is a FROZEN home-manager compatibility marker. It is
-# NOT a nixpkgs release and must not be bumped to track 26.05.
+# NOT a nixpkgs release and must not be bumped to track the pinned release.
 
 {
   nix.homeManagerStateVersion = "25.11";

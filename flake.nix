@@ -7,7 +7,7 @@
   inputs = {
     pins.url = "github:jpe-nix/jpe-nix-inputs-pins?ref=v0";
 
-    # Channel branch = intended major-version pin (26.05, stable). Renovate
+    # The pinned release is the intended stable major-version pin. Renovate
     # CANNOT bump this: it updates an input when its ref changes, and a
     # channel branch's ref never changes. deps-flake-lock.yml relocks the whole
     # file on a schedule instead, so nixpkgs-unstable — which feeds
