@@ -40,7 +40,7 @@
     # locking nix-ai's own transitive inputs (nix-claude-code, nix-codex,
     # nix-agy, ...) into this repo's flake.lock.
     nix-ai = {
-      url = "github:dryvist/nix-ai?ref=v8";
+      url = "github:jpe-nix/nix-ai?ref=v8";
       flake = false;
     };
 

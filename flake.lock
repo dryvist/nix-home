@@ -86,15 +86,15 @@
     "nix-ai": {
       "flake": false,
       "locked": {
-        "lastModified": 1796580975,
-        "narHash": "sha256-qY7BfgZQJTJK72O7agS1xKApRSx6GBEsdQwHx3CEK20=",
-        "owner": "dryvist",
+        "lastModified": 1796606531,
+        "narHash": "sha256-XW4bUo9TqdqIeoLcQ0C6C6tgd4hRh4VxYjliBPtMT9U=",
+        "owner": "jpe-nix",
         "repo": "nix-ai",
-        "rev": "1ebab2a838c5cb8cd6e1477cedd1c49f56c6d88e",
+        "rev": "4f50200bc9790137a8e2154cd28a4f0ef73d8578",
         "type": "github"
       },
       "original": {
-        "owner": "dryvist",
+        "owner": "jpe-nix",
         "ref": "v8",
         "repo": "nix-ai",
         "type": "github"
